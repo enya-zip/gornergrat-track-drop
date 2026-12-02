@@ -1,0 +1,2 @@
+# Deployment blocked — 2026-11-13
+Commit d85dea0 was pushed but NOT deployed. Automatic platform review rejected reproduction of the registered Gornergrat Bahn logo at app/public/assets/gornergrat.svg and implied official affiliation without authorization. No attempt made to evade or remove branding contrary to the requested brand identity. Existing public build remains unchanged. Needs platform-approved authorization resolution. No public tests of this revision or online score persistence were performed.

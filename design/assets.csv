@@ -1,0 +1,12 @@
+id,role,type,description,size/ratio,style line ref,source
+hero,intro and menu,image,red panoramic train alpine viaduct Matterhorn,2:3,alpine-miniature-v1,generate
+cover,launch and social cover,image,red panoramic train alpine railway hero,3:2,alpine-miniature-v1,generate
+landscape,play field surroundings,image,Matterhorn panorama with open alpine meadow foreground,3:4,alpine-miniature-v1,generate
+soundtrack,music,audio,"alpine rock instrumental: guitar riffs, live drums, alphorn and accordion",180s,audio-v2,generate
+rail,tile placement,audio,solid satisfying metal rail coupling click,1s,audio-v1,generate
+whistle,start and station,audio,warm Swiss electric train departure chime,2s,audio-v1,generate
+logo,brand identity,svg,unaltered official Gornergrat logo,1200x264,original,reference_media[0]
+pine,gameplay material,image,rendered alpine pine,1k,alpine-miniature-v1,generate
+rock,gameplay material,image,rendered alpine rock,1k,alpine-miniature-v1,generate
+train,gameplay material,image,rendered alpine train,1k,alpine-miniature-v1,generate
+grass,gameplay material,image,rendered alpine grass,1k,alpine-miniature-v1,generate

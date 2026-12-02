@@ -1,0 +1,17 @@
+{
+  "testedAt": "2026-11-13T15:17:19.625Z",
+  "testScope": "Local browser actual input with simulated run start; no production access",
+  "win": {
+    "completed": true,
+    "score": 4300,
+    "lives": 3,
+    "level": 4,
+    "frames": 7295
+  },
+  "loss": {
+    "completed": false,
+    "score": 60,
+    "lives": 0
+  },
+  "errors": []
+}
